@@ -1,0 +1,4 @@
+lang,examples,asr_wer,intent_acc,reply_lang_ok,template_rate,tts_roundtrip_wer
+en,3,0.051,1.0,1.0,0.0,0.013
+hi,3,0.067,1.0,1.0,1.0,0.028
+ta,3,0.17,0.667,1.0,1.0,0.178
